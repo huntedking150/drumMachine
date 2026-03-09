@@ -1,0 +1,26 @@
+.pad-bank {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+button {
+  width: 100px;
+  height: 100px;
+  margin: 10px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+#display {
+  margin-top: 20px;
+  font-size: 24px;
+  text-align: center;
+  background-color: #f0f0f0;
+  padding: 10px;
+  color: #333;
+}
+
+.error {
+  color: red;
+}
